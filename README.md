@@ -2,7 +2,7 @@
 
 ### Merhaba 🌎, Ben Efe
 
-5 yıldır kendi çapımda kod yazma ile ilgileniyorum! Frontend ve Backend geliştirmeleri yapabilirim. İlerleyen zamanlarda daha iyi işler çıkarmayı istiyorum.
+6 yıldır kendi çapımda kod yazma ile ilgileniyorum! Frontend ve Backend geliştirmeleri yapabilirim. İlerleyen zamanlarda daha iyi işler çıkarmayı istiyorum.
 
   - 🔭 Şu anda python uygulamaları ile ilgileniyorum
   - 🌱 Şu anda öğrenmekte olduğum diller; Python, Nodejs, Typescript, Javascript, Lua ve PHP.
