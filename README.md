@@ -1,13 +1,5 @@
 <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
 
-### Merhaba 🌎, Ben Efe
-
-6 yıldır kendi çapımda kod yazma ile ilgileniyorum! Frontend ve Backend geliştirmeleri yapabilirim. İlerleyen zamanlarda daha iyi işler çıkarmayı istiyorum.
-
-  - 🔭 Şu anda python uygulamaları ile ilgileniyorum
-  - 🌱 Şu anda öğrenmekte olduğum diller; Python, Nodejs, Typescript, Javascript, Lua ve PHP.
-  - 💬 Bana **Html, Css, Sass, Bootstrap, Javascript, Typescript, Lua, PHP** hakkında sorular sorular sorabilirsiniz.
-
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=efeysk&label=Profile%20views&color=0e75b6&style=flat" alt="efeysk" /> </p>
 
 
